@@ -11,5 +11,5 @@ Integrantes:
 * Luis Ángel Jaimes Mora
 
 # [Entregable](https://github.com/lajaimesm/ProyectoTEIS/wiki/Entregable)
-# Guía de estilo de programación
+# [Guía de estilo de programación](https://github.com/lajaimesm/ProyectoTEIS/wiki/Guía-de-estilo-de-programación)
 # Reglas de programación
