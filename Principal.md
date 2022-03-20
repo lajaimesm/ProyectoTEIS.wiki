@@ -9,7 +9,8 @@ Integrantes:
 * David Felipe García Contreras 
 
 * Luis Ángel Jaimes Mora
-# Entregable
+
+# [Entregable](https://github.com/lajaimesm/ProyectoTEIS/wiki/Entregable)
 # Guía de estilo de programación
 # Reglas de programación
 
