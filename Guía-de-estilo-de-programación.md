@@ -1,3 +1,5 @@
-Defina en esta página un documento corto con todas las indicaciones de estilo de codificación. Por ejemplo, defina estilo para los ifs, para los while, como nombrar las clases, los métodos, las variables, etc. Ejemplos
-[1](https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-1-basic-coding-standard.md)
-[2](https://guidelines.spatie.be/code-style/laravel-php)
+PSR-2: Coding Style Guide
+
+The style rules herein are derived from commonalities among the various member projects. When various authors collaborate across multiple projects, it helps to have one set of guidelines to be used among all those projects. Thus, the benefit of this guide is not in the rules themselves, but in the sharing of those rules.
+
+* For more info see [PSR-2 STYLE ](https://www.php-fig.org/psr/psr-2/)
