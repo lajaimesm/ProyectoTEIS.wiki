@@ -4,4 +4,4 @@
 2. 
 ![COSA2](https://media.discordapp.net/attachments/703093081465159751/958552741695848458/unknown.png?width=1298&height=655)
 3. 
-[https://cdn.discordapp.com/attachments/703093081465159751/958552878807650304/unknown.png](COSA3)
+![cosa3](https://media.discordapp.net/attachments/703093081465159751/958552878807650304/unknown.png)
