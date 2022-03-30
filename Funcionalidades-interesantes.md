@@ -1,1 +1,4 @@
-en esta página describa cuales son las 4 funcionalidades interesantes, y en qué archivos están implementadas (especifique la línea exacta desde donde arranca la implementación).
+* Search by price range Vasitos
+* Search by name and price Wines
+* Vasitos with lower price
+* Greater discount on wines
