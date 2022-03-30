@@ -1,1 +1,5 @@
-Defina en esta página las reglas que usted considera esenciales de programación en su proyecto Laravel. Divida las reglas por categorías (reglas para controladores, para modelos, para vistas, para rutas, etc). Ejemplo de reglas esenciales: (i) nunca haga un echo en un controlador. (ii) Toda ruta debe estar asociada a un controlador. (iii) Toda vista debe extender del layout master. (iv) Todas las vistas deben ser Blade. (v) nunca abra y cierre php dentro de las vistas. Etc. Nota: Si un compañero envía un pull request que no siga las reglas definidas en las 2 páginas anteriores, remítalo a esa documentación.
+# Rules for write code 
+
+1. All view need have a Controller 
+2. All Controler only can have a responsability 
+3. All Functions need declare in CamelCase
