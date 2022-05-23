@@ -16,3 +16,11 @@ para verificar que el codigo entregado sea de acuerdo a las siguientes reglas:
 
 Para revisar la información completa porfavor visitar el siguiente link:
 * Para obtener más información, consulte [ESTILO PSR-2] (https://www.php-fig.org/psr/psr-2/)
+
+
+### Instalación
+```
+# Ejecutar el siguiente comando por terminal
+https://guidelines.wecreate.digital/code-style/psr-2
+```
+
