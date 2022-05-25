@@ -9,6 +9,7 @@ permisos para modificar, agregar o eliminar elementos de la tienda, en términos
 la facilitación hacia las personas a través de lentes diferentes y únicos y que mejor que
 acompañado con un buen vino.**
 # 3) Class Diagram
-![Class Diagram](https://cdn.discordapp.com/attachments/705414685402464357/978356207804907520/963b7d61-1111-4a0e-8474-e59341f77f9c.jpg)
+![Untitled Diagram-Clases drawio](https://user-images.githubusercontent.com/53051443/170193226-30926306-3363-4a44-845d-b71ee7c06ccd.png)
+
 # 4) Architecture diagram
 ![Arquitecture](https://cdn.discordapp.com/attachments/705414685402464357/978355951683907584/33737a50-1e76-4b37-b978-05e93c2ca7ff.jpg)
